@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse live digital invitation samples and package prices in Indian rupees.">
+    <title>Invitation Samples &amp; Pricing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="catalog.js" defer></script>
+  </head>
+  <body>
+    <div class="top-rule" aria-hidden="true"></div>
+    <main class="page">
+      <header class="page-heading">
+        <div class="heading-copy">
+          <h1>Invitation samples</h1>
+          <p>Explore live digital invitations across traditions and occasions. All listed prices are in Indian rupees.</p>
+        </div>
+        <div class="heading-meta" aria-label="Catalog summary">
+          <span class="total-badge" id="total-badge"></span>
+        </div>
+      </header>
+
+      <section class="packages-strip" aria-label="Package overview">
+        <button type="button" class="package-tier" data-package="Basic">
+          <div class="tier-head">
+            <span class="tier-name">Basic</span>
+            <span class="tier-price">₹699 – ₹1,199</span>
+          </div>
+          <p class="tier-desc">Digital invitation card. RSVP add-on available for ₹200 on ₹999 designs.</p>
+        </button>
+        <button type="button" class="package-tier" data-package="Premium">
+          <div class="tier-head">
+            <span class="tier-name">Premium</span>
+            <span class="tier-price">₹1,499</span>
+          </div>
+          <p class="tier-desc">Includes opening animation and RSVP. Wishes box +₹200 on select designs.</p>
+        </button>
+        <button type="button" class="package-tier" data-package="Signature">
+          <div class="tier-head">
+            <span class="tier-name">Signature</span>
+            <span class="tier-price">₹1,999 – ₹2,999</span>
+          </div>
+          <p class="tier-desc">₹1,999 includes RSVP &amp; wishes box; ₹2,999 includes all features.</p>
+        </button>
+        <button type="button" class="package-tier" data-package="Ask for pricing">
+          <div class="tier-head">
+            <span class="tier-name">Custom</span>
+            <span class="tier-price">Ask for price</span>
+          </div>
+          <p class="tier-desc">Tailored packages for house warmings, birthdays, and special events.</p>
+        </button>
+      </section>
+
+      <section class="controls-bar" aria-label="Filter invitation samples">
+        <div class="occasion-tabs" id="occasion-tabs" role="tablist" aria-label="Occasion">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-category="all">All</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="Muslim">Muslim</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="Hindu">Hindu</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="Christian">Christian</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="House warming">House warming</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="Birthday">Birthday</button>
+        </div>
+
+        <div class="filters-row">
+          <label class="filter-field filter-search">
+            <span class="sr-only">Search samples</span>
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input id="search-filter" type="search" placeholder="Search couple name, occasion, or link...">
+          </label>
+
+          <label class="filter-field">
+            <span>Package</span>
+            <select id="package-filter">
+              <option value="all">All packages</option>
+              <option value="Basic">Basic</option>
+              <option value="Premium">Premium</option>
+              <option value="Signature">Signature</option>
+              <option value="Ask for pricing">Ask for pricing</option>
+            </select>
+          </label>
+
+          <label class="filter-field">
+            <span>Sort</span>
+            <select id="sort-filter">
+              <option value="default">Featured order</option>
+              <option value="price-asc">Price: Low to high</option>
+              <option value="price-desc">Price: High to low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <div class="results-bar">
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <button type="button" class="reset-btn" id="reset-filters" hidden>Clear filters</button>
+      </div>
+
+      <section class="sample-grid" id="sample-list" aria-label="Invitation samples"></section>
+
+      <div class="empty-state" id="empty-message" hidden>
+        <p class="empty-title">No matching invitation samples</p>
+        <p class="empty-subtitle">Try adjusting your search term, occasion, or package filter.</p>
+        <button type="button" class="empty-reset-btn" id="empty-reset-btn">Reset all filters</button>
+      </div>
+
+      <footer class="page-footer">
+        <p class="pricing-note">Confirm final inclusions and customization details when ordering. Basic ₹999: RSVP available for ₹200 extra. Premium ₹1,499 includes opening animation and RSVP; wishes box is ₹200 extra on select designs. Signature ₹1,999 includes RSVP and wishes box; ₹2,999 includes everything.</p>
+      </footer>
+    </main>
+  </body>
+</html>
